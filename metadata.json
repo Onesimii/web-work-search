@@ -1,0 +1,6 @@
+{
+  "name": "BishkekJobs PRO",
+  "description": "Профессиональная платформа для поиска работы и отслеживания вакансий в Бишкеке.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
